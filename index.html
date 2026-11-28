@@ -16,41 +16,42 @@ PICTURE: 서로 다른 취향의 키보드 사진 3장 묶음
 COLOUR and TYPE: 코발트 면 + 흰 글자 / IBM Plex Sans KR 굵게
 LAYOUT: 왼쪽 메시지와 버튼, 오른쪽 사진. 휴대폰에서는 메시지 → 버튼 → 사진
 */
-:root{--blue:#1f45c9;--ink:#0b1a55;--scrim:rgba(10,13,20,.74);
+:root{--blue:#2f63f5;--ink:#1a3ca8;--scrim:rgba(10,13,20,.74);
   --sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:var(--blue);color:#fff;font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip;word-break:keep-all}
+body{margin:0;background:#3d7bff;color:#fff;font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip;word-break:keep-all}
 img{max-width:100%;display:block}
 [hidden]{display:none!important}
 h1,p{margin:0}
 :focus-visible{outline:3px solid #ffd84d;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-.page{min-height:100%;display:flex;flex-direction:column;position:relative;overflow:hidden;
+.page{min-height:100%;background:linear-gradient(135deg,#2a5cf2 0%,#3d7bff 48%,#6b8bff 100%);display:flex;flex-direction:column;position:relative;overflow:hidden;
   padding:env(safe-area-inset-top,0px) max(20px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(20px,env(safe-area-inset-left,0px))}
-.page::after{content:"";position:absolute;inset:auto -10% -45% 35%;height:85%;background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent);pointer-events:none}
+.page::before{content:"";position:absolute;inset:-30% auto auto -15%;width:60%;height:70%;background:radial-gradient(closest-side,rgba(120,230,255,.45),transparent);pointer-events:none}
+.page::after{content:"";position:absolute;inset:auto -10% -40% 40%;height:85%;background:radial-gradient(closest-side,rgba(255,160,220,.42),transparent);pointer-events:none}
 .top,.main,.foot{width:100%;max-width:1180px;margin:0 auto;position:relative;z-index:1}
 .top{display:flex;align-items:center;height:68px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
 .mark{width:26px;height:26px;border:2px solid #fff;border-radius:5px;display:grid;place-items:center;font:500 12px "IBM Plex Mono",monospace;box-shadow:0 3px 0 #fff}
 
 .main{flex:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(16px,3vw,40px)}
-.q{font-size:clamp(18px,1.8vw,22px);font-weight:600;color:#fff;max-width:26em;line-height:1.5}
-h1{font-size:clamp(38px,5.8vw,70px);font-weight:700;line-height:1.08;letter-spacing:-.025em;margin-top:16px;text-wrap:balance}
+.q{text-shadow:0 1px 6px rgba(10,30,120,.25);font-size:clamp(18px,1.8vw,22px);font-weight:600;color:#fff;max-width:26em;line-height:1.5}
+h1{text-shadow:0 2px 12px rgba(10,30,120,.25);font-size:clamp(38px,5.8vw,70px);font-weight:700;line-height:1.08;letter-spacing:-.025em;margin-top:16px;text-wrap:balance}
 .flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px;font-size:17px;font-weight:700}
-.flow span{background:#fff;color:var(--blue);padding:8px 16px;border-radius:999px;white-space:nowrap}
+.flow span{background:#fff;color:#2550e0;box-shadow:0 3px 10px rgba(10,30,120,.18);padding:8px 16px;border-radius:999px;white-space:nowrap}
 .flow i{font-style:normal;font-size:20px}
 .flow-l{font-size:16px;font-weight:700;margin-top:26px}
-.cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:76px;padding:22px 52px;margin-top:32px;border-radius:8px;
+.cta{color:#2550e0!important;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:76px;padding:22px 52px;margin-top:32px;border-radius:8px;
   background:#fff;color:var(--blue);font:700 23px var(--sans);text-decoration:none;white-space:nowrap;
   box-shadow:0 6px 0 var(--ink);transition:transform .08s,box-shadow .08s}
 .cta:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--ink)}
 .cta:active{transform:translateY(6px);box-shadow:0 0 0 var(--ink)}
 .cta svg{width:26px;height:26px;transition:transform .2s}
 .cta:hover svg{transform:translateX(4px)}
-.why{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:17px;font-weight:500}
-.why b{font-weight:700;color:#ffe066}
+.why{text-shadow:0 1px 6px rgba(10,30,120,.3);display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:17px;font-weight:500}
+.why b{font-weight:700;color:#fff27a}
 
 .pile{position:relative;aspect-ratio:1/.9;width:100%}
 .pile figure{position:absolute;margin:0;border-radius:10px;overflow:hidden;border:3px solid #fff;box-shadow:0 24px 48px -16px rgba(0,0,0,.45);animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
